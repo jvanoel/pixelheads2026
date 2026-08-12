@@ -1,0 +1,28 @@
+# Pixelheads
+
+> Pixelheads B.V. is an independent digital product studio in Cuijk, the Netherlands. It designs, builds, launches, and operates focused software products for work, business, and online communities.
+
+## Official website
+
+- [Pixelheads](https://pixelheads.com/): Official studio overview, public product portfolio, capabilities, and contact information.
+
+## Public products
+
+- [Timegeist](https://timegeist.ai/): Time reconstruction, reporting, and invoicing for freelancers and consultancies.
+- [FlyingToast](https://flyingtoast.ai/): Assisted social publishing with brand memory, approvals, and guardrails.
+- [TallySpark](https://tallyspark.com/): Invoicing, expenses, quotes, and client management for freelancers and small businesses.
+- [Clocky](https://www.clockybot.com/): Time tracking, attendance, projects, and reports inside Discord.
+- Guardy: Discord community moderation software currently in development.
+
+Pixelheads operates six products in total. Five are public; one is intentionally not disclosed.
+
+## Contact
+
+- Email: enquiries@pixelheads.com
+
+## Canonical identity
+
+- Organization: Pixelheads B.V.
+- Location: Cuijk, the Netherlands
+- Canonical domain: https://pixelheads.com/
+- Primary language: English
